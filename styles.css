@@ -337,11 +337,13 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- Photos ---------- */
 figure { margin: 0; }
-.hero__grid { grid-template-columns: 1fr 1.15fr; grid-template-areas: "copy photo" "today photo"; align-items: start; row-gap: var(--space-4); }
+.hero__grid { grid-template-columns: 1fr 1.15fr; grid-template-areas: "copy photo" "today today"; align-items: center; row-gap: var(--space-6); }
 .hero__copy { grid-area: copy; }
-.today { grid-area: today; }
-.hero__photo { grid-area: photo; align-self: stretch; border: 2px solid var(--fg); border-radius: var(--radius); overflow: hidden; min-height: 420px; background: var(--paper); }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+.today { grid-area: today; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); }
+.today__place { border-left: 2px dashed var(--border); padding-left: var(--space-4); }
+/* La photo garde son format d'origine : jamais recadrée, quelle que soit la largeur */
+.hero__photo { grid-area: photo; border: 2px solid var(--fg); border-radius: var(--radius); overflow: hidden; }
+.hero__photo img { width: 100%; height: auto; display: block; }
 
 .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: var(--space-6); }
 .gallery figure { position: relative; border: 2px solid var(--fg); border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 5; background: var(--paper); }
@@ -360,7 +362,6 @@ figure { margin: 0; }
 
 @media (max-width: 1024px) {
   .hero__grid { grid-template-columns: 1fr; grid-template-areas: "copy" "photo" "today"; }
-  .hero__photo { min-height: 0; aspect-ratio: 3 / 2; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .split-photo { grid-template-columns: 1fr; }
 }
@@ -417,3 +418,7 @@ figure { margin: 0; }
 .legal__table { overflow-x: auto; }
 .todo { background: #fff3c4; color: #5c4400; padding: 1px 6px; border-radius: 4px; font-weight: 700; }
 .legal__back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: var(--space-3); color: var(--primary); font-weight: 700; }
+@media (max-width: 760px) {
+  .today { flex-direction: column; align-items: stretch; gap: var(--space-3); }
+  .today__place { border-left: 0; padding-left: 0; border-top: 2px dashed var(--border); padding-top: var(--space-3); }
+}

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Josefin+Sans:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -20,7 +20,7 @@
   <header class="nav" id="top">
     <div class="wrap nav__inner">
       <a href="#top" class="brand" aria-label="Le Baromètre, retour en haut">
-        <img class="logo logo--on-light" src="img/logo-dark.png" alt="Baromètre" width="292" height="114">
+        <img class="logo logo--on-light" src="img/logo-dark.png?v=2" alt="Baromètre" width="1400" height="525">
       </a>
       <nav aria-label="Navigation principale" class="nav__nav">
         <ul class="nav__links" id="menu">
@@ -44,7 +44,7 @@
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <h1 id="hero-title" class="hero__logo">
-            <img class="logo logo--on-light" src="img/logo-dark.png" alt="Le Baromètre" width="292" height="114">
+            <img class="logo logo--on-light" src="img/logo-dark.png?v=2" alt="Le Baromètre" width="1400" height="525">
           </h1>
           <p class="lead">Bar à tapas, croquettes, tartares, pâtes, boulettes et grillades sur braises. Bières belges artisanales et vins. Afterworks et concerts.</p>
           <div class="cta-row">
@@ -56,15 +56,19 @@
           </div>
         </div>
 
-        <aside class="today" aria-labelledby="today-title">          <h2 id="today-title" class="today__title">Aujourd'hui</h2>
+        <aside class="today" aria-labelledby="today-title">
+          <div>
+          <h2 id="today-title" class="today__title">Aujourd'hui</h2>
           <p class="today__state" id="today-state">Mercredi au samedi</p>
           <p class="today__detail" id="today-detail">Mercredi à vendredi : 12h – 14h et 19h – 21h30. Samedi : 12h – 14h.</p>
-          <hr>
+          </div>
+          <div class="today__place">
           <p class="today__addr">11, Rue Camille Giroul<br>5150 Floreffe</p>
           <a class="link" href="https://www.google.com/maps/search/?api=1&query=11+Rue+Camille+Giroul+5150+Floreffe" target="_blank" rel="noopener">Itinéraire</a>
+          </div>
         </aside>
         <figure class="hero__photo">
-          <img src="img/facade.jpg" alt="La façade du Baromètre avec son enseigne et ses parasols rouges" width="1400" height="944" fetchpriority="high">
+          <img src="img/burger.jpg" alt="Burger Tex-Mex servi sur planche, avec salade et frites" width="1080" height="806" fetchpriority="high">
         </figure>
       </div>
     </section>
@@ -98,7 +102,7 @@
 
     <dialog class="menu" id="la-carte" aria-labelledby="menu-title">
       <div class="menu__head">
-        <img class="menu__logo" src="img/logo-dark.png" alt="" width="292" height="114">
+        <img class="menu__logo" src="img/logo-dark.png?v=2" alt="" width="1400" height="525">
         <div>
           <h2 id="menu-title" class="menu__title">La carte</h2>
           <p class="menu__sub">Carte de juillet 2026 · prix en euros</p>
@@ -301,7 +305,7 @@
 
   <footer class="footer">
     <div class="wrap">
-      <p class="footer__logo"><img src="img/logo-light.png" alt="Le Baromètre" width="292" height="114" loading="lazy"></p>
+      <p class="footer__logo"><img src="img/logo-light.png?v=2" alt="Le Baromètre" width="1400" height="525" loading="lazy"></p>
       <div class="footer__row">
         <p>© <span id="y"></span> Le Baromètre, 11 rue Camille Giroul, 5150 Floreffe. 081 45 16 91</p>
         <nav class="footer__legal" aria-label="Informations légales">
