@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lebarometre-maquette.onrender.com/sitemap.xml
