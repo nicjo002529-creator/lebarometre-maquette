@@ -3,17 +3,356 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Le Baromètre, bar et cuisine à Floreffe</title>
+  <title>Le Baromètre | Restaurant et bar à tapas à Floreffe</title>
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Maquette de refonte non officielle du Baromètre, Floreffe : tapas, croquettes, tartares, grillades sur braises, bières belges artisanales, vins, afterworks et concerts.">
+  <meta name="description" content="Restaurant au pied de l'abbaye de Floreffe : tapas, croquettes, tartares, grillades sur braises et bières belges artisanales. Du mercredi au samedi midi.">
   <meta name="theme-color" content="#E91E28">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Le Baromètre">
+  <meta property="og:title" content="Le Baromètre | Restaurant et bar à tapas à Floreffe">
+  <meta property="og:description" content="Tapas, croquettes, tartares, grillades sur braises et bières belges artisanales, au pied de l'abbaye de Floreffe.">
+  <meta property="og:image" content="https://lebarometre-maquette.onrender.com/img/burger.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="806">
+  <meta property="og:image:alt" content="Le burger Tex-Mex du Baromètre">
+  <meta property="og:url" content="https://lebarometre-maquette.onrender.com/">
+  <meta property="og:locale" content="fr_BE">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="img/burger.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Josefin+Sans:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="preload" href="fonts/abril-fatface.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/libre-baskerville.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=19">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Le Baromètre",
+  "url": "https://www.lebarometre.be/",
+  "logo": "https://www.lebarometre.be/img/logo-dark.webp",
+  "image": "https://www.lebarometre.be/img/burger.jpg",
+  "telephone": "+32 81 45 16 91",
+  "email": "info@lebarometre.be",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "11 rue Camille Giroul",
+    "postalCode": "5150",
+    "addressLocality": "Floreffe",
+    "addressCountry": "BE"
+  },
+  "servesCuisine": [
+    "Tapas",
+    "Grillades",
+    "Cuisine belge"
+  ],
+  "acceptsReservations": "True",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "12:00",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "19:00",
+      "closes": "21:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "12:00",
+      "closes": "14:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/p/Barom%C3%A8tre-Floreffe-61565102643443/",
+    "https://www.tripadvisor.fr/Restaurant_Review-g2028046-d12707262-Reviews-Barometre-Floreffe_The_Ardennes_Wallonia.html"
+  ],
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Carte de juillet 2026",
+    "url": "https://www.lebarometre.be/#la-carte",
+    "inLanguage": "fr",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Bar à planchas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Viva Tapas",
+            "description": "Houmous zaatar & grissini · Olives · Mortadella · Crevettes · Pilon de poulet épicé · Pão de queijo · Croustade & tapenade",
+            "offers": {
+              "@type": "Offer",
+              "price": "12.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Panisses spécialité marseillaise",
+            "description": "Frites de purée de pois chiches, herbes et ail",
+            "offers": {
+              "@type": "Offer",
+              "price": "10.50",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Bar de partage",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Poêlée de pâtes fiduà",
+            "description": "Chorizo & crevettes Nobashi",
+            "offers": {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Croquettes de crevettes maison",
+            "description": "Mayonnaise aux herbes fraîches · Salade",
+            "offers": [
+              {
+                "@type": "Offer",
+                "price": "18",
+                "priceCurrency": "EUR",
+                "name": "2 pièces"
+              },
+              {
+                "@type": "Offer",
+                "price": "27",
+                "priceCurrency": "EUR",
+                "name": "3 pièces"
+              }
+            ]
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Croquettes scampi basilic artisanales",
+            "description": "Mayonnaise aux herbes fraîches · Salade",
+            "offers": [
+              {
+                "@type": "Offer",
+                "price": "16",
+                "priceCurrency": "EUR",
+                "name": "2 pièces"
+              },
+              {
+                "@type": "Offer",
+                "price": "24",
+                "priceCurrency": "EUR",
+                "name": "3 pièces"
+              }
+            ]
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Vitello tonnato",
+            "description": "Veau basse température, sauce thon, câpres & roquette",
+            "offers": {
+              "@type": "Offer",
+              "price": "16",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Carpaccio de bœuf Holstein fumé",
+            "description": "Burrata, huile basilic & roquette",
+            "offers": {
+              "@type": "Offer",
+              "price": "18",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cassolette de scampis",
+            "description": "Curry · Tomate · Lait de coco · Gingembre · Ail",
+            "offers": {
+              "@type": "Offer",
+              "price": "18",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Plats",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Boulettes à l'italienne",
+            "description": "Cœur de mozza · Basilic · Graines Salade & frites maison coupées à la main, cuites à la graisse de bœuf",
+            "offers": {
+              "@type": "Offer",
+              "price": "19.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tartare de bœuf espagnol",
+            "description": "Salade & patatas",
+            "offers": {
+              "@type": "Offer",
+              "price": "24",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Vege bowl",
+            "description": "Purée de betterave & feta, pois chiches grillés aux épices, carottes fondantes, chou-fleur au curry, falafels",
+            "offers": {
+              "@type": "Offer",
+              "price": "24",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Bar à pasta",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Paccheri",
+            "description": "Saucisses au fenouil · Artichaut · Oignons · Tomates",
+            "offers": {
+              "@type": "Offer",
+              "price": "22",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Bar à grillades",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Tex-Mex burger",
+            "description": "Burger Angus · Guacamole · Cheddar · Oignons rouges · Sauce salsa · Nachos Salade & frites maison",
+            "offers": {
+              "@type": "Offer",
+              "price": "22",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Brochette d'agneau",
+            "description": "Sauce yaourt · Légumes rôtis & poivrons grillés · Pommes de terre",
+            "offers": {
+              "@type": "Offer",
+              "price": "25",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chorizos grillés",
+            "description": "Pico de gallo à la coriandre et au citron vert",
+            "offers": {
+              "@type": "Offer",
+              "price": "25",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cassolette terre & mer gratinée",
+            "description": "Ravioles scampis curry · Jambon ibérique · Saumon fumé · Scampis · Crème tomate au curry",
+            "offers": {
+              "@type": "Offer",
+              "price": "28",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Bar à desserts",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Madame Blanche et chocolat chaud",
+            "offers": {
+              "@type": "Offer",
+              "price": "11",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Brioche perdue comme dans mon enfance",
+            "description": "Pomme au calvados et glace caramel beurre salé",
+            "offers": {
+              "@type": "Offer",
+              "price": "11.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Moelleux au chocolat cœur fondant",
+            "description": "Crème fraîche et glace caramel beurre salé",
+            "offers": {
+              "@type": "Offer",
+              "price": "11",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Ananas grillé",
+            "description": "Tranche d'ananas rôtie sur braises, sorbet coco, amandes effilées torréfiées, sorbet citron vert et dulce de leche",
+            "offers": {
+              "@type": "Offer",
+              "price": "11.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café ou thé gourmand",
+            "description": "Assortiment",
+            "offers": {
+              "@type": "Offer",
+              "price": "11",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -22,7 +361,7 @@
   <header class="nav" id="top">
     <div class="wrap nav__inner">
       <a href="#top" class="brand" aria-label="Le Baromètre, retour en haut">
-        <img class="logo logo--on-light" src="img/logo-dark.png?v=2" alt="Baromètre" width="1400" height="525">
+        <img class="logo logo--on-light" src="img/logo-dark.webp" alt="Baromètre" width="1000" height="375">
       </a>
       <nav aria-label="Navigation principale" class="nav__nav">
         <ul class="nav__links" id="menu">
@@ -46,7 +385,8 @@
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <h1 id="hero-title" class="hero__logo">
-            <img class="logo logo--on-light" src="img/logo-dark.png?v=2" alt="Le Baromètre" width="1400" height="525">
+            <img class="logo logo--on-light" src="img/logo-dark.webp" alt="Le Baromètre" width="1000" height="375">
+            <span class="sr-only">, restaurant et bar à tapas à Floreffe</span>
           </h1>
           <p class="lead">Bar à tapas, croquettes, tartares, pâtes, boulettes et grillades sur braises. Bières belges artisanales et vins. Afterworks et concerts.</p>
           <div class="cta-row">
@@ -70,7 +410,7 @@
           </div>
         </aside>
         <figure class="hero__photo">
-          <img src="img/burger.jpg" alt="Burger Tex-Mex servi sur planche, avec salade et frites" width="1080" height="806" fetchpriority="high">
+          <img src="img/burger.webp" alt="Burger Tex-Mex servi sur planche, avec salade et frites" width="1080" height="806" fetchpriority="high">
         </figure>
       </div>
     </section>
@@ -95,16 +435,16 @@
         </ul>
       </div>
       <div class="wrap gallery">
-        <figure><img src="img/croquettes.jpg" alt="Croquettes maison, salade et mayonnaise aux herbes" width="900" height="829" loading="lazy"><figcaption>Croquettes maison</figcaption></figure>
-        <figure><img src="img/grillade.jpg" alt="Deux burgers sur la grille, au-dessus des braises" width="1000" height="750" loading="lazy"><figcaption>Cuisson sur braises</figcaption></figure>
-        <figure><img src="img/boulettes.jpg" alt="Boulettes au cœur de mozzarella" width="1000" height="750" loading="lazy"><figcaption>Boulettes à l'italienne</figcaption></figure>
-        <figure><img src="img/trancheuse.jpg" alt="La trancheuse Berkel du bar" width="900" height="888" loading="lazy"><figcaption>La trancheuse Berkel</figcaption></figure>
+        <figure><img src="img/croquettes.webp" alt="Croquettes maison, salade et mayonnaise aux herbes" width="800" height="737" loading="lazy"><figcaption>Croquettes maison</figcaption></figure>
+        <figure><img src="img/grillade.webp" alt="Deux burgers sur la grille, au-dessus des braises" width="800" height="600" loading="lazy"><figcaption>Cuisson sur braises</figcaption></figure>
+        <figure><img src="img/boulettes.webp" alt="Boulettes au cœur de mozzarella" width="800" height="600" loading="lazy"><figcaption>Boulettes à l'italienne</figcaption></figure>
+        <figure><img src="img/trancheuse.webp" alt="La trancheuse Berkel du bar" width="800" height="789" loading="lazy"><figcaption>La trancheuse Berkel</figcaption></figure>
       </div>
     </section>
 
     <dialog class="menu" id="la-carte" aria-labelledby="menu-title">
       <div class="menu__head">
-        <img class="menu__logo" src="img/logo-dark.png?v=2" alt="" width="1400" height="525">
+        <img class="menu__logo" src="img/logo-dark.webp" alt="" width="1000" height="375">
         <div>
           <h2 id="menu-title" class="menu__title">La carte</h2>
           <p class="menu__sub">Carte de juillet 2026 · prix en euros</p>
@@ -233,7 +573,7 @@
         <p class="measure">Les dates sont annoncées sur la page Facebook du Baromètre.</p>
         <a class="btn btn--outline" href="https://www.facebook.com/p/Barom%C3%A8tre-Floreffe-61565102643443/" target="_blank" rel="noopener">Voir la page Facebook</a>
         </div>
-        <figure class="photo"><img src="img/terrasse-soir.jpg" alt="La terrasse en soirée, sous les guirlandes lumineuses" width="1000" height="991" loading="lazy"></figure>
+        <figure class="photo"><img src="img/terrasse-soir.webp" alt="La terrasse en soirée, sous les guirlandes lumineuses" width="800" height="793" loading="lazy"></figure>
       </div>
     </section>
 
@@ -284,7 +624,7 @@
             </table>
           </div>
           <div class="card">
-            <img class="card__photo" src="img/batiment.jpg" alt="Le bâtiment du Baromètre vu de la rue" width="1000" height="978" loading="lazy">
+            <img class="card__photo" src="img/batiment.webp" alt="Le bâtiment du Baromètre vu de la rue" width="800" height="782" loading="lazy">
             <h3>Adresse</h3>
             <address>11, Rue Camille Giroul<br>5150 Floreffe</address>
             <p class="muted">Grand parking sur la place de Soviret.</p>
@@ -307,7 +647,7 @@
 
   <footer class="footer">
     <div class="wrap">
-      <p class="footer__logo"><img src="img/logo-light.png?v=2" alt="Le Baromètre" width="1400" height="525" loading="lazy"></p>
+      <p class="footer__logo"><img src="img/logo-light.webp" alt="Le Baromètre" width="1000" height="375" loading="lazy"></p>
       <div class="footer__row">
         <p>© <span id="y"></span> Le Baromètre, 11 rue Camille Giroul, 5150 Floreffe. 081 45 16 91</p>
         <nav class="footer__legal" aria-label="Informations légales">
