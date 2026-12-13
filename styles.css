@@ -422,3 +422,5 @@ figure { margin: 0; }
   .today { flex-direction: column; align-items: stretch; gap: var(--space-3); }
   .today__place { border-left: 0; padding-left: 0; border-top: 2px dashed var(--border); padding-top: var(--space-3); }
 }
+
+.footer__credit { margin: var(--space-3) 0 0; font-family: var(--label); font-size: .8rem; letter-spacing: .02em; color: var(--on-ink); opacity: .75; }
