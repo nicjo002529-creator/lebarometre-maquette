@@ -13,18 +13,19 @@
   <meta property="og:site_name" content="Le Baromètre">
   <meta property="og:title" content="Le Baromètre | Restaurant et bar à tapas à Floreffe">
   <meta property="og:description" content="Tapas, croquettes, tartares, grillades sur braises et bières belges artisanales, au pied de l'abbaye de Floreffe.">
-  <meta property="og:image" content="https://lebarometre-maquette.onrender.com/img/burger.jpg">
-  <meta property="og:image:width" content="1080">
-  <meta property="og:image:height" content="806">
-  <meta property="og:image:alt" content="Le burger Tex-Mex du Baromètre">
+  <meta property="og:image" content="https://lebarometre-maquette.onrender.com/img/facade-chef.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Le chef devant la façade du Baromètre">
   <meta property="og:url" content="https://lebarometre-maquette.onrender.com/">
   <meta property="og:locale" content="fr_BE">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="img/burger.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="img/facade-chef.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/abril-fatface.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/libre-baskerville.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="v2.css?v=5">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -361,18 +362,19 @@
   <header class="nav" id="top">
     <div class="wrap nav__inner">
       <a href="#top" class="brand" aria-label="Le Baromètre, retour en haut">
-        <img class="logo logo--on-light" src="img/logo-dark.webp" alt="Baromètre" width="1000" height="375">
+        <img class="logo logo--light" src="img/logo-light.webp" alt="Baromètre" width="1000" height="375">
+        <img class="logo logo--dark" src="img/logo-dark.webp" alt="Baromètre" width="1000" height="375">
       </a>
       <nav aria-label="Navigation principale" class="nav__nav">
         <ul class="nav__links" id="menu">
-          <li><a href="#la-carte" data-open-menu>La carte</a></li>
-          <li><a href="#comptoir">Bières</a></li>
+          <li><a href="#le-barometre">Le restaurant</a></li>
+          <li><a href="#carte">La carte</a></li>
           <li><a href="#agenda">Agenda</a></li>
           <li><a href="#infos">Horaires & accès</a></li>
         </ul>
       </nav>
       <div class="nav__end">
-        <a class="btn btn--sm hide-sm" href="tel:+3281451691">Réserver</a>
+        <button class="btn btn--sm hide-sm" type="button" data-open-resa>Réserver</button>
         <button class="icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
@@ -381,74 +383,56 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <h1 id="hero-title" class="hero__logo">
-            <img class="logo logo--on-light" src="img/logo-dark.webp" alt="Le Baromètre" width="1000" height="375">
-            <span class="sr-only">, restaurant et bar à tapas à Floreffe</span>
-          </h1>
-          <p class="lead">Bar à tapas, croquettes, tartares, pâtes, boulettes et grillades sur braises. Bières belges artisanales et vins. Afterworks et concerts.</p>
-          <div class="cta-row">
-            <a class="btn btn--lg" href="tel:+3281451691">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
-              Réserver une table
-            </a>
-            <a class="btn btn--outline btn--lg" href="#la-carte" data-open-menu>Voir la carte</a>
-          </div>
+    <section class="hero2" aria-labelledby="hero-title">
+      <img class="hero2__bg" src="img/facade-chef.webp" alt="Le chef, en tablier de cuir, devant la façade et l'enseigne du Baromètre" width="1920" height="1280" fetchpriority="high">
+      <div class="wrap hero2__inner">
+        <h1 id="hero-title" class="hero2__title"><span class="sr-only">Le Baromètre, </span>Restaurant et bar à tapas à Floreffe</h1>
+        <p class="hero2__lead">Bar à tapas, croquettes, tartares, pâtes, boulettes et grillades sur braises. Bières belges artisanales et vins. Afterworks et concerts.</p>
+        <div class="cta-row">
+          <button class="btn btn--lg" type="button" data-open-resa><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Réserver une table</button>
+          <a class="btn btn--ghost btn--lg" href="#carte">Voir la carte</a>
         </div>
-
-        <aside class="today" aria-labelledby="today-title">
-          <div>
-          <h2 id="today-title" class="today__title">Aujourd'hui</h2>
-          <p class="today__state" id="today-state">Mercredi au samedi</p>
-          <p class="today__detail" id="today-detail">Mercredi à vendredi : 12h – 14h et 19h – 21h30. Samedi : 12h – 14h.</p>
-          </div>
-          <div class="today__place">
-          <p class="today__addr">11, Rue Camille Giroul<br>5150 Floreffe</p>
-          <a class="link" href="https://www.google.com/maps/search/?api=1&query=11+Rue+Camille+Giroul+5150+Floreffe" target="_blank" rel="noopener">Itinéraire</a>
-          </div>
-        </aside>
-        <figure class="hero__photo">
-          <img src="img/burger.webp" alt="Burger Tex-Mex servi sur planche, avec salade et frites" width="1080" height="806" fetchpriority="high">
-        </figure>
+      </div>
+      <div class="wrap hero2__bar">
+        <p class="hero2__place">11 rue Camille Giroul, Floreffe</p>
+        <p class="hero2__status"><strong id="today-state">Mercredi au samedi</strong> <span id="today-detail">Mercredi à vendredi : 12h – 14h et 19h – 21h30. Samedi : 12h – 14h.</span></p>
       </div>
     </section>
 
-    <section class="section section--paper" id="le-barometre" aria-labelledby="about-title">
-      <div class="wrap">
-        <h2 id="about-title" class="h2">Le Baromètre</h2>
-        <p class="measure">Un restaurant convivial au pied de l'abbaye de Floreffe, ouvert depuis 2017. Les grillades cuisent sur des braises de charbon végétal, ce qui donne aux viandes leur goût et leur tendreté.</p>
-        <p class="measure">Le chef est aux fourneaux, au bar et parfois en salle.</p>
+    <section class="section" id="le-barometre" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div data-reveal>
+          <h2 id="about-title" class="h2">Le Baromètre</h2>
+          <p class="statement">Un restaurant convivial au pied de l'abbaye de Floreffe, ouvert depuis 2017.</p>
+          <p class="measure">Les grillades cuisent sur des braises de charbon végétal, ce qui donne aux viandes leur goût et leur tendreté. Le chef est aux fourneaux, au bar et parfois en salle.</p>
+          <a class="link" href="#infos">Horaires et accès</a>
+        </div>
+        <div class="about__photos" data-reveal>
+          <img class="about__big" src="img/batiment.webp" alt="Le bâtiment du Baromètre vu de la rue" width="800" height="782" loading="lazy">
+          <img class="about__small" src="img/trancheuse.webp" alt="La trancheuse Berkel du bar" width="800" height="789" loading="lazy">
+        </div>
       </div>
     </section>
 
-    <section class="section" id="carte" aria-labelledby="carte-title">
-      <div class="wrap carte-intro">
-        <div>
+    <section class="section carte2" id="carte" aria-labelledby="carte-title">
+      <div class="wrap carte2__grid">
+        <div class="carte2__intro" data-reveal>
           <h2 id="carte-title" class="h2">La carte</h2>
-          <p class="muted measure">Carte de juillet 2026.</p>
-          <button class="btn btn--lg" type="button" data-open-menu>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            Voir la carte
-          </button>
+          <p class="carte2__sub">Carte de juillet 2026. Prix en euros.</p>
+          <button class="btn btn--ghost" type="button" data-open-menu>Voir la carte complète</button>
         </div>
-        <ul class="carte-cats" aria-label="Rubriques de la carte">
-          <li>Bar à planchas</li>
-          <li>Bar de partage</li>
-          <li>Plats</li>
-          <li>Bar à pasta</li>
-          <li>Bar à grillades, cuisson sur braises</li>
-          <li>Bar à desserts</li>
-        </ul>
-      </div>
-      <div class="wrap gallery">
-        <figure><img src="img/croquettes.webp" alt="Croquettes maison, salade et mayonnaise aux herbes" width="800" height="737" loading="lazy"><figcaption>Croquettes maison</figcaption></figure>
-        <figure><img src="img/grillade.webp" alt="Deux burgers sur la grille, au-dessus des braises" width="800" height="600" loading="lazy"><figcaption>Cuisson sur braises</figcaption></figure>
-        <figure><img src="img/boulettes.webp" alt="Boulettes au cœur de mozzarella" width="800" height="600" loading="lazy"><figcaption>Boulettes à l'italienne</figcaption></figure>
-        <figure><img src="img/trancheuse.webp" alt="La trancheuse Berkel du bar" width="800" height="789" loading="lazy"><figcaption>La trancheuse Berkel</figcaption></figure>
+        <div data-reveal>
+          <div class="tabs" role="tablist" aria-label="Rubriques de la carte" id="carte-tabs"></div>
+          <div class="carte2__panel" id="carte-panel" role="tabpanel" tabindex="0"></div>
+        </div>
       </div>
     </section>
+
+    <div class="gallery band">
+      <figure><img src="img/croquettes.webp" alt="Croquettes maison, salade et mayonnaise aux herbes" width="800" height="737" loading="lazy"><figcaption>Croquettes maison</figcaption></figure>
+      <figure><img src="img/grillade.webp" alt="Deux burgers sur la grille, au-dessus des braises" width="800" height="600" loading="lazy"><figcaption>Cuisson sur braises</figcaption></figure>
+      <figure><img src="img/boulettes.webp" alt="Boulettes au cœur de mozzarella" width="800" height="600" loading="lazy"><figcaption>Boulettes à l'italienne</figcaption></figure>
+    </div>
 
     <dialog class="menu" id="la-carte" aria-labelledby="menu-title">
       <div class="menu__head">
@@ -567,31 +551,29 @@
       </div>
     </dialog>
 
-    <section class="section section--dark" id="comptoir" aria-labelledby="comptoir-title">
-      <div class="wrap">
+    <section class="section comptoir2" id="comptoir" aria-labelledby="comptoir-title">
+      <div class="wrap" data-reveal>
         <h2 id="comptoir-title" class="h2">Bières et vins</h2>
-        <p class="measure">Uniquement des bières belges artisanales. Vins au verre ou à la bouteille.</p>
+        <p class="statement">Uniquement des bières belges artisanales. Vins au verre ou à la bouteille.</p>
       </div>
     </section>
 
-    <section class="section" id="agenda" aria-labelledby="agenda-title">
-      <div class="wrap split-photo">
-        <div>
+    <section class="agenda2" id="agenda" aria-labelledby="agenda-title">
+      <img src="img/terrasse-soir.webp" alt="La terrasse en soirée, sous les guirlandes lumineuses" width="800" height="793" loading="lazy">
+      <div class="agenda2__copy" data-reveal>
         <h2 id="agenda-title" class="h2">Afterworks, concerts et brunch</h2>
         <p class="measure">Certains dimanches, le Baromètre ouvre pour « Brunchez-vous ? », son brunch.</p>
         <p class="measure">Les dates des afterworks, des concerts et des brunchs sont annoncées sur la page Facebook du Baromètre.</p>
         <a class="btn btn--outline" href="https://www.facebook.com/p/Barom%C3%A8tre-Floreffe-61565102643443/" target="_blank" rel="noopener">Voir la page Facebook</a>
-        </div>
-        <figure class="photo"><img src="img/terrasse-soir.webp" alt="La terrasse en soirée, sous les guirlandes lumineuses" width="800" height="793" loading="lazy"></figure>
       </div>
     </section>
 
-    <section class="section section--paper" id="avis" aria-labelledby="avis-title">
-      <div class="wrap avis">
+    <section class="section section--dark avis2" id="avis" aria-labelledby="avis-title">
+      <div class="wrap avis" data-reveal>
         <div>
           <h2 id="avis-title" class="h2">Avis clients</h2>
-          <p class="muted measure">Note relevée sur Tripadvisor en octobre 2026.</p>
-          <a class="btn btn--outline" href="https://www.tripadvisor.fr/Restaurant_Review-g2028046-d12707262-Reviews-Barometre-Floreffe_The_Ardennes_Wallonia.html" target="_blank" rel="noopener">Lire les avis sur Tripadvisor</a>
+          <p class="measure avis2__note">Note relevée sur Tripadvisor en octobre 2026.</p>
+          <a class="btn btn--ghost" href="https://www.tripadvisor.fr/Restaurant_Review-g2028046-d12707262-Reviews-Barometre-Floreffe_The_Ardennes_Wallonia.html" target="_blank" rel="noopener">Lire les avis sur Tripadvisor</a>
         </div>
         <div class="rating">
           <p class="rating__score"><span>4,6</span> / 5</p>
@@ -613,7 +595,31 @@
       </div>
     </section>
 
-    <section class="section" id="infos" aria-labelledby="infos-title">
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq2" data-reveal>
+        <h2 id="faq-title" class="h2">Bon à savoir</h2>
+        <div class="faq">
+          <details>
+            <summary>Quels jours le Baromètre est-il ouvert ?</summary>
+            <p>Du mercredi au vendredi, midi et soir, et le samedi midi. Fermé le dimanche, le lundi et le mardi.</p>
+          </details>
+          <details>
+            <summary>Comment réserver une table ?</summary>
+            <p>Par téléphone, au <a href="tel:+3281451691">081 45 16 91</a>.</p>
+          </details>
+          <details>
+            <summary>Où se garer ?</summary>
+            <p>Sur le grand parking de la place de Soviret.</p>
+          </details>
+          <details>
+            <summary>Que faire en cas d'allergie ?</summary>
+            <p>Certains plats peuvent contenir des allergènes. Signalez votre allergie ou votre intolérance au serveur.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="infos" aria-labelledby="infos-title">
       <div class="wrap">
         <h2 id="infos-title" class="h2 head">Horaires et accès</h2>
         <div class="infos">
@@ -650,7 +656,8 @@
               <a class="link" href="https://www.google.com/maps/search/?api=1&query=11+Rue+Camille+Giroul+5150+Floreffe" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
             </div>
           </div>
-        </div>      </div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -674,7 +681,31 @@
     </div>
   </footer>
 
-    <nav class="actionbar" aria-label="Actions rapides">
+  <dialog class="resa" id="reserver" aria-labelledby="resa-title">
+    <div class="resa__head">
+      <h2 id="resa-title">Réserver une table</h2>
+      <button class="icon-btn" type="button" data-close-resa aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="resa__body">
+      <p>Les réservations se prennent par téléphone.</p>
+      <p><a class="phone" href="tel:+3281451691">081 45 16 91</a></p>
+      <p class="resa__status" id="resa-status"></p>
+      <h3>Horaires</h3>
+      <ul class="resa__hours">
+        <li><span>Mercredi à vendredi</span><b>12h – 14h, 19h – 21h30</b></li>
+        <li><span>Samedi</span><b>12h – 14h</b></li>
+        <li><span>Dimanche à mardi</span><b>Fermé</b></li>
+      </ul>
+      <h3>Adresse</h3>
+      <p>11, Rue Camille Giroul, 5150 Floreffe<br>Grand parking sur la place de Soviret.</p>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&query=11+Rue+Camille+Giroul+5150+Floreffe" target="_blank" rel="noopener">Itinéraire</a>
+    </div>
+    <div class="resa__foot">
+      <a class="btn btn--lg" href="tel:+3281451691"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Appeler le 081 45 16 91</a>
+    </div>
+  </dialog>
+
+  <nav class="actionbar" aria-label="Actions rapides">
     <a href="tel:+3281451691">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
       Appeler
@@ -690,6 +721,7 @@
   </nav>
 
   <script src="main.js?v=16"></script>
+  <script src="v2.js?v=1"></script>
   <script src="consent.js?v=16"></script>
 </body>
 </html>

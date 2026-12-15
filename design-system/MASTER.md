@@ -50,3 +50,11 @@ pour la carte avec `aspect-ratio` (#19) · zones tactiles ≥ 44 px · pas de d�
 - Pas de numérotation décorative (01, 02…), pas de flèches (→, ↗) dans les liens, pas de tirets cadratins dans le texte.
 - Pas d'ombres décalées ni d'effet de soulèvement au survol ; survol des boutons = changement de couleur.
 - Le skill ne recense qu'un seul « tic d'IA » (dégradés violet / rose) ; les autres règles ci-dessus sont des choix éditoriaux.
+
+
+## Version 2 (décembre 2026)
+
+- Mise en page : photo d'accueil plein écran (façade et chef), navigation transparente puis blanche, sections alternées noir / blanc / papier, traits fins de 1 px, rayon de 4 px.
+- Styles propres à la v2 dans `v2.css`, comportements dans `v2.js` (onglets de la carte, panneau de réservation, apparition au défilement).
+- Identité inchangée : noir, blanc, rouge du logo ; Abril Fatface, Libre Baskerville, Josefin Sans.
+- Toujours interdits : sur-titres en capitales, numéros décoratifs, flèches dans les liens, textes inventés.
